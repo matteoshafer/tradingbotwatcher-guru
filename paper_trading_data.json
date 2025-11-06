@@ -1,0 +1,170 @@
+{
+  "usdt_balance": 1000000.0,
+  "btc_balance": 0.0,
+  "trade_history": [
+    {
+      "type": "BUY",
+      "timestamp": "2025-10-26T14:19:39.734061",
+      "usdt_amount": 150000.0,
+      "btc_amount": 3.3333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 850000.0,
+      "new_btc_balance": 3.3333333333333335
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-10-26T14:19:43.740371",
+      "usdt_amount": 127500.0,
+      "btc_amount": 2.8333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 722500.0,
+      "new_btc_balance": 6.166666666666667
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-10-26T14:19:45.744891",
+      "usdt_amount": 108375.0,
+      "btc_amount": 2.408333333333333,
+      "price": 45000.0,
+      "new_usdt_balance": 614125.0,
+      "new_btc_balance": 8.575
+    },
+    {
+      "type": "SELL",
+      "timestamp": "2025-10-26T14:19:47.752046",
+      "usdt_amount": 385874.99999999994,
+      "btc_amount": 8.575,
+      "price": 45000.0,
+      "new_usdt_balance": 1000000.0,
+      "new_btc_balance": 0.0
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-10-26T21:03:40.616728",
+      "usdt_amount": 150000.0,
+      "btc_amount": 3.3333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 850000.0,
+      "new_btc_balance": 3.3333333333333335
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-10-26T21:03:44.642422",
+      "usdt_amount": 127500.0,
+      "btc_amount": 2.8333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 722500.0,
+      "new_btc_balance": 6.166666666666667
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-10-26T21:03:46.656045",
+      "usdt_amount": 108375.0,
+      "btc_amount": 2.408333333333333,
+      "price": 45000.0,
+      "new_usdt_balance": 614125.0,
+      "new_btc_balance": 8.575
+    },
+    {
+      "type": "SELL",
+      "timestamp": "2025-10-26T21:03:48.674093",
+      "usdt_amount": 385874.99999999994,
+      "btc_amount": 8.575,
+      "price": 45000.0,
+      "new_usdt_balance": 1000000.0,
+      "new_btc_balance": 0.0
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-10-26T21:03:52.689738",
+      "usdt_amount": 150000.0,
+      "btc_amount": 3.3333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 850000.0,
+      "new_btc_balance": 3.3333333333333335
+    },
+    {
+      "type": "SELL",
+      "timestamp": "2025-10-26T21:03:56.703272",
+      "usdt_amount": 150000.0,
+      "btc_amount": 3.3333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 1000000.0,
+      "new_btc_balance": 0.0
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-10-26T22:14:02.998888",
+      "usdt_amount": 150000.0,
+      "btc_amount": 3.3333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 850000.0,
+      "new_btc_balance": 3.3333333333333335
+    },
+    {
+      "type": "SELL",
+      "timestamp": "2025-11-05T12:03:08.058001",
+      "usdt_amount": 150000.0,
+      "btc_amount": 3.3333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 1000000.0,
+      "new_btc_balance": 0.0
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-11-05T12:03:11.074372",
+      "usdt_amount": 150000.0,
+      "btc_amount": 3.3333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 850000.0,
+      "new_btc_balance": 3.3333333333333335
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-11-05T12:03:15.095143",
+      "usdt_amount": 127500.0,
+      "btc_amount": 2.8333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 722500.0,
+      "new_btc_balance": 6.166666666666667
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-11-05T12:03:17.111680",
+      "usdt_amount": 108375.0,
+      "btc_amount": 2.408333333333333,
+      "price": 45000.0,
+      "new_usdt_balance": 614125.0,
+      "new_btc_balance": 8.575
+    },
+    {
+      "type": "SELL",
+      "timestamp": "2025-11-05T12:03:19.125742",
+      "usdt_amount": 385874.99999999994,
+      "btc_amount": 8.575,
+      "price": 45000.0,
+      "new_usdt_balance": 1000000.0,
+      "new_btc_balance": 0.0
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2025-11-05T12:03:23.145069",
+      "usdt_amount": 150000.0,
+      "btc_amount": 3.3333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 850000.0,
+      "new_btc_balance": 3.3333333333333335
+    },
+    {
+      "type": "SELL",
+      "timestamp": "2025-11-05T12:03:25.162111",
+      "usdt_amount": 150000.0,
+      "btc_amount": 3.3333333333333335,
+      "price": 45000.0,
+      "new_usdt_balance": 1000000.0,
+      "new_btc_balance": 0.0
+    }
+  ],
+  "positions": [],
+  "last_updated": "2025-11-05T12:03:25.162111"
+}
